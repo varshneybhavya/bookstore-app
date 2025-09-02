@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "George Orwell",
+    "title": "1984",
+    "price": 9.99,
+    "category": "Dystopian",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksooks-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 2,
+    "name": "J.K. Rowling",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "price": 12.99,
+    "category": "Fantasy",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksooks-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 3,
+    "name": "Yuval Noah Harari",
+    "title": "Sapiens: A Brief History of Humankind",
+    "price": 14.50,
+    "category": "Non-fiction",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksooks-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 4,
+    "name": "F. Scott Fitzgerald",
+    "title": "The Great Gatsby",
+    "price": "free",
+    "category": "Classic",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 5,
+    "name": "Michelle Obama",
+    "title": "Becoming",
+    "price": 11.99,
+    "category": "Biography",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=bookspg"
+  },
+  {
+    "id": 6,
+    "name": "Stephen King",
+    "title": "The Shining",
+    "price": 8.75,
+    "category": "Horror",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksg"
+  },
+  {
+    "id": 7,
+    "name": "Jane Austen",
+    "title": "Pride and Prejudice",
+    "price": "free",
+    "category": "Classic",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 8,
+    "name": "Lewis Carroll",
+    "title": "Alice's Adventures in Wonderland",
+    "price": "free",
+    "category": "Children's",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=books"
+  },
+  {
+    "id": 9,
+    "name": "Mark Twain",
+    "title": "The Adventures of Tom Sawyer",
+    "price": "free",
+    "category": "Adventure",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksjpg"
+  },
+  {
+    "id": 10,
+    "name": "Mary Shelley",
+    "title": "Frankenstein",
+    "price": "free",
+    "category": "Horror",
+    "image": "https://www.freepik.com/free-vector/books-stack-realistic_1537673.htm#fromView=search&page=1&position=1&uuid=118509d8-4d46-4383-90b3-0aff7518f06d&query=booksin.jpg"
+  }
+]
